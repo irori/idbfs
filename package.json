@@ -17,5 +17,8 @@
     "build": "make",
     "test": "node --test test.mjs"
   },
-  "license": "Unlicense"
+  "license": "Unlicense",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
