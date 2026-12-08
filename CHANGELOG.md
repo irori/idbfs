@@ -1,3 +1,6 @@
+## 7.0.4 - 2026-12-08
+- Rebuilt with Emscripten 7.0.4
+
 ## 7.0.2 - 2026-12-06
 - Rebuilt with Emscripten 7.0.2
 
